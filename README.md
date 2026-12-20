@@ -63,6 +63,10 @@
   *Keywords: Crypto AI Agent, Payment Ecosystem Intelligence, Retail AI Investing*  
   Integrated AI agents within the Block (Square/CashApp) ecosystem focusing on crypto trading and financial decision support.
 
+- **[Unhidea Research MCP](https://unhidea.com/en/mcp)**  
+  *Keywords: Equity Research, Institutional Briefings, Remote MCP, Market Intelligence*  
+  Independent institutional research commentary, cross-bank briefings, live market desks, and a strictly read-only remote MCP server (11 tools, 8 prompts) for AI research and trading agents.
+
 ---
 
 ## 🛠️ Open-Source Multi-Agent Trading Frameworks
